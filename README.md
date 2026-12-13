@@ -21,24 +21,24 @@ Works with **Claude Code**, **Cursor**, **VS Code**, and any Streamable HTTP MCP
 
 **Claude Code (CLI):**
 
-```bash
-claude mcp add oss-sbom-gate --transport http [https://veritasops--oss-sbom-gate.apify.actor/mcp](https://veritasops--oss-sbom-gate.apify.actor/mcp) --header "Authorization: Bearer YOUR_APIFY_TOKEN"
-```
+~~~bash
+claude mcp add oss-sbom-gate --transport http https://veritasops--oss-sbom-gate.apify.actor/mcp --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+~~~
 
 **Cursor / Windsurf / Generic MCP JSON (`mcp.json`):**
 
-```json
+~~~json
 {
   "mcpServers": {
     "oss-sbom-gate": {
-      "url": "[https://veritasops--oss-sbom-gate.apify.actor/mcp](https://veritasops--oss-sbom-gate.apify.actor/mcp)",
+      "url": "https://veritasops--oss-sbom-gate.apify.actor/mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
     }
   }
 }
-```
+~~~
 
 ### Option B — Apify Hosted MCP Gateway (Browser OAuth, No Token Needed)
 
